@@ -1,0 +1,7 @@
+.env
+venv/
+db/
+*.pdf
+__pycache__/
+notes.txt
+doc.txt
